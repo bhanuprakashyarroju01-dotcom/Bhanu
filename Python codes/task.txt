@@ -1,0 +1,160 @@
+-------String Reversing--------
+
+s="My name is Bhanu Prakash"
+for i in range(len(s)-1,-1,-1):
+    print(s[i],end='')
+
+
+hsakarP unahB si eman yM
+
+
+------list ----------
+
+weeks=['Monday','Tuesday','Wednsday']
+rev=[]
+for i in range(len(weeks)-1,-1,-1):
+    rev.append(weeks[i])
+
+['Wednsday', 'Tuesday', 'Monday']
+
+
+for i in range(len(weeks)-1,-1,-1):
+    rev.append(weeks[i][::-1])
+
+['yadsndeW', 'yadseuT', 'yadnoM']
+
+
+
+------nested list------------
+
+lst=[[1,2,3],[4,5,6],[7,8,9]]
+
+for i in lst:
+    for j in i:
+        print(j,end=' ')
+    print()
+
+    
+1 2 3 
+4 5 6 
+7 8 9 
+-----------------
+for i in lst:
+    sum=0
+    for j in i:
+        print(j,end=' ')
+        sum+=j
+    print(sum)
+
+    
+1 2 3 6
+4 5 6 15
+7 8 9 24
+
+------------------
+for i in lst:
+    sum=0
+    for j in i:
+        print(j,end=' ')
+        sum+=j
+    print("Sum =",sum)
+
+    
+1 2 3 Sum = 6
+4 5 6 Sum = 15
+7 8 9 Sum = 24
+-------------------------
+
+
+file_name="Tata_croma_delicious_ind_data_2025-10-08.csv"
+m=file_name.rfind("_",0,len(file_name))
+n=file_name.rfind(".",0,len(file_name))
+
+
+print("Date =",file_name[m+1:n])
+print("Type =",file_name[n+1:])
+
+Date = 2025-10-08
+Type = csv
+
+-------------------
+file_name="Tata_croma_delicious_ind_data_2025-10-08.csv"
+lst=file_name.split("_")
+print("Date =",lst[len(lst)-1][:-4])
+print("Type =",lst[len(lst)-1][-3:])
+
+Date = 2025-10-08
+Type = csv
+
+------------------------------------
+
+n=int(input())
+for i in range(1,n+1):
+    print(" "*(n-i)+'* '*i)
+for j in range(1,n+1):
+    print(" "*j+"* "*(n-j))
+
+    * 
+   * * 
+  * * * 
+ * * * * 
+* * * * * 
+ * * * * 
+  * * * 
+   * * 
+    * 
+
+---------------------------------
+n=int(input())
+for i in range(1,n+1):
+    print("* "*n)
+
+    
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * * 
+
+----------------------------------
+m=int(input())
+n=int(input())
+for i in range(1,n+1):
+    print("* "*m)
+
+    
+* * * * 
+* * * * 
+* * * * 
+* * * * 
+* * * * 
+---------------------------
+for i in range(1,m+1):
+    print("* "*n)
+
+    
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * *
+----------------------------
+
+n=int(input())
+for i in range(1,n+1,2):
+    print(" "*(n-i)+'* '*i)
+for j in range(2,n+1,2):
+    print(" "*j+"* "*(n-j))
+
+
+
+    * 
+  * * * 
+* * * * * 
+  * * * 
+    * 
+--------------------------
+
+
+
+
+

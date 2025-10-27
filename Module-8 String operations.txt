@@ -1,0 +1,490 @@
+String operations:
+=====================
+
+declaration statements
+
+>>> s1 = 'welcome to python'
+>>> print(s1)
+welcome to python
+>>> s2 = "welcome to python"
+>>> print(s2)
+welcome to python
+>>> s3 = ''' welcomt to python
+python is portable '''
+>>> print(s3)
+ welcome to python
+python is portable 
+>>> s4 = """ welcome to python
+python is portable """
+>>> print(s4)
+ welcome to python
+python is portable 
+
+length of string : 
+-------------
+>>> len(s4)
+38
+>>> len(s1)
+17
+
+Indexing of string : 
+------------------
+
+p	y	t	h	o	n
+0	1	2	3	4	5
+-6	-5	-4	-3	-2	-1
+
+
+Strling slicing : 
+=================
+
+	name = 'Vaarahi Cloud Technologies!'
+
+	print(name)          # Prints complete string
+	print (name[0])       # Prints first character of the string
+	print (name[2:5])     # Prints characters starting from 3rd to 5th
+	print (name[2:])      # Prints string starting from 3rd character
+	print (name * 2)      # Prints string two times
+	print (name + "INSTITUTE") # Prints concatenated string
+	
+
+		
+	Vaarahi Cloud Technologies!
+	V
+	ara
+	arahi Cloud Technologies!
+	Vaarahi Cloud Technologies!Vaarahi Cloud Technologies!
+	Vaarahi Cloud Technologies!INSTITUTE
+
+	
+>>> name = "Vaarahi Cloud Technologies"
+>>> name[::1]
+'Vaarahi Cloud Technologies'
+>>> name[::-1]
+'seigolonhceT duolC iharaaV'	
+	
+	
+string reverse:
+================
+
+s = "python"
+
+
+	for i in s:
+		print(i,end='')
+
+print("\n")
+	
+for i in range(len(s)-1,-1,-1):
+	print(s[i],end ='')
+
+print("\n")	
+
+for i in range(-1,-len(s)-1,-1):
+	print(s[i],end='')
+#p			y		t		h		o 		n
+#0			1		2		3		4		5
+#-6         -5       -4      -3       -2       -1
+#
+#len(s) --> 6
+
+
+>>> str1 = "welcome"
+>>> str1[0:3]
+'wel'
+>>> str1[::-1]
+'emoclew'
+
+
+repeating string : 
+--------------------
+
+>>> str1 = "python"
+>>> str1 * 2
+'pythonpython'
+
+
+>>> str1 = "core python"
+
+>>> str1[3 : 5]
+'e '
+>>> str1[5:7]
+'py'
+>>> str1[5:7] * 2
+
+concatenation of strings: 
+-----------------------
+
+>>> str1 = "python"
+>>> str2 = "hadoop"
+>>> s3 = s1 + s2
+
+>>> s3 = str1 + str2
+>>> print(s3)
+
+checking membership:
+----------------------
+
+>>>str1 = "come"
+>>> str2 = "welcome to python"
+>>> if(str1 in str2):
+	print("membership")
+	
+	
+
+comparting strings; 
+-------------------
+
+s1 = "book"
+s2 = "pen"
+if(s1 == s2):
+	print("same")
+else: 
+	print("not same")
+	
+
+Remvoing spaces from string : 
+-------------------------====
+
+lstrip() --> remove spaces left side
+rstrip() --> remove spaces right side
+strip() ---> remove spaces both sides
+
+>>> if ('python' == '  python'):
+	print("same")
+else:
+	print("not same")
+
+	
+not same
+>>> if('python' == '  python'.lstrip()):
+	print("same")
+else:
+	print("not same")
+
+	
+same
+
+
+
+counting substring in a string :
+
+-----------------
+
+str1 = 'welcome to python . python is portable'
+
+n = str1.count('python')
+
+print(n)
+
+
+str1 = 'python python'
+
+n = str1.count('p',0,5)
+
+print(n)
+
+ 
+
+
+str1 = 'python is opensource. python is portable'
+
+n = str1.count('python',0,len(str1))
+
+print(n)
+
+
+
+Strings are Immutable :
+
+-------------------------
+
+ 
+
+In python :
+
+ 
+
+numbers, strings,tuples -> Immutable
+
+Lists,sets,dictionaries --> mutable
+
+ 
+
+str1 = "welcome to python"
+
+print(str1[4])
+
+ str1[4] = 'Y'
+
+ 
+
+ Replacing a string with another string :
+
+-----------------------------------------
+
+ stringname.replace(old,new)
+
+ 
+>>> str = 'this is a beautiful girl'
+
+>>> str1 = 'girl'
+
+>>> str2 = 'flower'
+
+>>> print(str.replace(str1,str2))
+
+this is a beautiful flower
+
+>>> 
+
+ 
+
+splitting and joining strings:
+
+----------------------------------
+
+ 
+splitting :
+
+=========
+
+ 
+
+str = "one,two,three,four"
+str_lst = str.split(',')
+
+ print(str_lst)
+
+ 
+
+for i in str_lst:
+
+                print(i)
+
+               
+
+['one', 'two', 'three', 'four']
+
+one
+
+two
+
+three
+
+four
+
+ 
+
+joining:
+
+==========
+
+separator.join(str)
+
+here str is list.
+
+str = "one,two,three,four"
+
+str_lst = str.split(',')
+
+print(str_lst)
+
+for i in str_lst:
+
+                print(i)
+
+               
+
+str2 = '|'.join(str_lst)
+
+print(str2)
+
+ 
+
+D:\Users\phani\Desktop>python python_exercise.py
+
+['one', 'two', 'three', 'four']
+
+one
+
+two
+
+three
+
+four
+
+one|two|three|four
+
+
+
+str = ['apple','guava','grapes','mango']
+
+sep = ':'
+
+str1 = sep.join(str)
+
+print(str1)
+
+ 
+
+D:\Users\-phani\Desktop>python python_exercise.py
+
+apple:guava:grapes:mango
+
+ 
+Finding substrings: 
+--------------------
+
+find(),index(),rfind(),rindex()
+
+it will return first occurence of substring in give string
+
+mainstring.find(substring,beging,ending)
+
+
+>>> str1 = "welcome to python"
+
+>>> str2 = "to"
+>>> n = str1.find(str2,0,len(str1))
+>>>print("string find at %s position" % (n+1))
+
+>>> n = str1.index(str2,0,len(str1))
+
+Changing case of string:
+
+-----------------------
+
+
+str = 'Welcome to vaarahi cloud technologies'
+
+
+
+str = 'Welcome to vaarahi cloud technologies'
+
+print(str)
+
+print(str.upper())
+
+print(str.lower())
+
+print(str.swapcase())
+
+print(str.title())
+
+ 
+
+D:\Users\phani\Desktop>python python_exercise.py
+
+Welcome to vaarahi cloud technologies
+
+WELCOME TO VAARAHI CLOUD TECHNOLOGIES
+
+welcome to vaarahi cloud technologies
+
+wELCOME TO VAARAHI CLOUD TECHNOLOGIES
+
+Welcome To Vaarahi Cloud Technologies
+============================================================
+
+String testing methods:
+----------------------
+
+isalnum() -->  [a to z,A to Z,0-9]
+isalpha() -->  [ a to z , A to Z]
+isdigit() -->  [0-9]
+islower() -->   [a to z]
+istitle() ---> each of word of string starts with capital letter
+
+>>> str = "VaarahiCloudTechnologies!"
+>>> str.isalnum()
+False
+>>> str = "VaarahiCloudTechnologies123"
+>>> str.isalnum()
+True
+
+
+
+>>> str = "VaarahiCloudTechnologies"
+>>> str.isalpha()
+True
+>>> str1 = "VaarahiCloudTechnologies123"
+>>> str1.isalpha()
+False
+
+
+
+>>> str1 = "12345"
+>>> str1.isdigit()
+True
+>>> str2 = "123abcd"
+>>> str2.isdigit()
+False
+
+
+
+>>> str1 = "welcome to python"
+>>> str1.istitle()
+False
+>>> str2 = "Welcome To Python"
+>>> str2.istitle()
+True
+
+
+mobile number validation
+--------------------------
+num=input("enter mobile number\n".title())
+
+if (len(str(num)) != 10):
+	print("invalid mobile number")
+elif (str(num).isdigit()== False):
+	print(" in_valid mobile number")
+else:
+	print(" valid mobile number")
+
+
+
+	
+	
+
+Find number of characters and words : 
+-------------------------------------
+
+str1 = "Welcome to python"
+j = 0
+w = 0
+for i in str1:
+	j +=1
+	if(i == ' '):
+		w += 1
+
+print("no.of characters ",j)
+print("no.of words",(w+1))
+
+
+
+Insert substring to into a string :
+---------------------------------
+
+str1 = "python is a language"
+str2 = "programming"
+n = 10
+str3 = [] 
+
+
+for i in range(0,11):
+	str3.append(str1[i])
+
+else:
+	str3.append(' ')
+	
+for j in range(0,len(str2)):
+	str3.append(str2[j])
+
+
+for k in range(n+1,len(str1)):
+	str3.append(str1[k])
+
+print(''.join(str3))
+
+==============================
